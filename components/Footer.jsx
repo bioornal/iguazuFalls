@@ -24,7 +24,7 @@ export default function Footer() {
         </div>
         <div className={styles.legal}>
           <p>© {new Date().getUTCFullYear()} {SITE_NAME}</p>
-          <a className={styles.designerLink} href="https://selva-digital.vercel.app/" target="_blank" rel="noopener noreferrer">Selva Digital Diseños</a>
+          <a className={styles.designerLink} href="https://www.selvadigitalweb.com/" target="_blank" rel="noopener noreferrer">Selva Digital Diseños</a>
         </div>
       </div>
     </footer>
